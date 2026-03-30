@@ -1,0 +1,188 @@
+.section {
+  padding: var(--section-padding-y) 0;
+  background: var(--gradient-dark-section);
+}
+
+.channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.pill {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.pillDot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-full);
+  background: var(--color-dt-cyan);
+  flex-shrink: 0;
+}
+
+/* QR mockup */
+.qrBlock {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border-subtle);
+  align-items: center;
+}
+
+.qrCode {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-md);
+  background:
+    repeating-linear-gradient(
+      0deg,
+      var(--color-dt-cyan-dim) 0px, var(--color-dt-cyan-dim) 4px,
+      transparent 4px, transparent 8px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      var(--color-dt-cyan-dim) 0px, var(--color-dt-cyan-dim) 4px,
+      transparent 4px, transparent 8px
+    );
+  border: 2px solid var(--color-border-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.qrCodeInner {
+  width: 32px;
+  height: 32px;
+  background: var(--color-dt-cyan);
+  border-radius: var(--radius-sm);
+  opacity: 0.8;
+}
+
+.qrLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-1);
+}
+
+.qrValue {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--fw-bold);
+  color: var(--color-dt-cyan);
+}
+
+.qrDelta {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-top: 4px;
+}
+
+/* NPS */
+.npsSection { margin-bottom: var(--space-4); }
+
+.sectionMiniLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+.npsRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.npsBadge {
+  flex: 1;
+  background: var(--color-bg-card-elevated);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  text-align: center;
+  border: 1px solid var(--color-border-subtle);
+}
+
+.npsBadgeValue {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--fw-bold);
+}
+
+.npsBadgeLabel {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.promotors .npsBadgeValue  { color: var(--color-success); }
+.neutros .npsBadgeValue    { color: var(--color-warning); }
+.detractores .npsBadgeValue{ color: var(--color-error); }
+
+.npsBar {
+  background: var(--color-bg-card-elevated);
+  border-radius: var(--radius-full);
+  height: 8px;
+  overflow: hidden;
+  display: flex;
+}
+
+.npsBarPromotor  { width: 68%; background: var(--color-success); border-radius: var(--radius-full) 0 0 var(--radius-full); }
+.npsBarNeutro    { width: 22%; background: var(--color-warning); }
+.npsBarDetractor { width: 10%; background: var(--color-error); border-radius: 0 var(--radius-full) var(--radius-full) 0; }
+
+/* Requests */
+.requestsBox {
+  background: var(--color-bg-card-elevated);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.requestsTrackRow {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  margin-bottom: var(--space-2);
+}
+
+.requestsTrack {
+  flex: 1;
+  height: 6px;
+  background: var(--color-border-subtle);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.requestsFill {
+  width: 84%;
+  height: 100%;
+  background: var(--color-dt-cyan);
+  border-radius: var(--radius-full);
+}
+
+.requestsPct {
+  font-size: var(--text-xs);
+  color: var(--color-dt-cyan);
+  font-weight: 600;
+  min-width: 28px;
+}
+
+.requestsMeta {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
